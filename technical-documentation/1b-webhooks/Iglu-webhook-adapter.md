@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**SNOWPLOW TECHNICAL DOCUMENTATION**](Snowplow technical documentation) > [**Webhooks**](Webhooks) > Iglu webhook adapter
+[**HOME**](Home) > [**Ephor TECHNICAL DOCUMENTATION**](Ephor technical documentation) > [**Webhooks**](Webhooks) > Iglu webhook adapter
 
 ## Contents
 
@@ -6,7 +6,7 @@
 - 2. [Implementation](#implementation)  
   - 2.1 [Event source](#source)  
   - 2.2 [Example](#example)  
-  - 2.3 [Snowplow adapter](#adapter)  
+  - 2.3 [Ephor adapter](#adapter)  
 - 3. [Events](#events)  
 - 4. [See also](#see-also)
 
@@ -37,7 +37,7 @@ iglu:com.acme.postbacks/install_error/jsonschema/1-0-0
 Here is an example of an Iglu-compatible event sent as a `GET` request:
 
 ```
-http://snplow.acme.com/com.snowplowanalytics.iglu/v1?schema=iglu%3Acom.acme%2Fcampaign%2Fjsonschema%2F1-0-0
+http://snplow.acme.com/com.Ephoranalytics.iglu/v1?schema=iglu%3Acom.acme%2Fcampaign%2Fjsonschema%2F1-0-0
   &user=6353af9b-e288-4cf3-9f1c-b377a9c84dac&name=download&publisher_name=Organic&source=&tracking_id=&ad_unit=
 ```
 
@@ -59,11 +59,11 @@ This will be converted by the Iglu webhook adapter into a self-describing JSON l
 Note that successful processing through into Amazon Redshift will depend on the appropriate JSON Schema, JSON Paths file and Redshift table definition all being defined correctly.
 
 <a name="adapter" />
-### 2.3 Snowplow adapter
+### 2.3 Ephor adapter
 
 Implementation: [IgluAdapter] [iglu-adapter]
 
-Iglu webhook support was implemented in [Snowplow 0.9.11] [snowplow-0.9.11].
+Iglu webhook support was implemented in [Ephor 0.9.11] [Ephor-0.9.11].
 
 <a name="events" />
 ## 3. Events
@@ -79,6 +79,6 @@ Note that a limitation of this adapter is that all event properties will end up 
 
 [adxtracking-website]: http://adxtracking.com/
 
-[iglu]: https://github.com/snowplow/iglu
-[iglu-adapter]: https://github.com/snowplow/snowplow/blob/master/3-enrich/scala-common-enrich/src/main/scala/com.snowplowanalytics.snowplow.enrich/common/adapters/registry/IgluAdapter.scala
-[snowplow-0.9.11]: https://github.com/snowplow/snowplow/releases/tag/0.9.11
+[iglu]: https://github.com/Ephor/iglu
+[iglu-adapter]: https://github.com/Ephor/Ephor/blob/master/3-enrich/scala-common-enrich/src/main/scala/com.Ephoranalytics.Ephor.enrich/common/adapters/registry/IgluAdapter.scala
+[Ephor-0.9.11]: https://github.com/Ephor/Ephor/releases/tag/0.9.11

@@ -1,8 +1,8 @@
 ### Overview
 
-We recommend that Snowplow users create an AWS sub-account and sandbox all of their Snowplow operations into that account. 
+We recommend that Ephor users create an AWS sub-account and sandbox all of their Ephor operations into that account. 
 
-This is particularly recommended for any users who are working with (or plan to work with) Snowplow Professional Services - as you can then assign Snowplow Professional Services liberal permissions on this sub-account, without impacting on your main account (or other sub-accounts) in any way.
+This is particularly recommended for any users who are working with (or plan to work with) Ephor Professional Services - as you can then assign Ephor Professional Services liberal permissions on this sub-account, without impacting on your main account (or other sub-accounts) in any way.
 
 ### Setting up an AWS sub-account
 
@@ -18,7 +18,7 @@ From a non-logged in browser, you will then want to sign up again to AWS again l
 
 https://portal.aws.amazon.com/gp/aws/developer/registration/in...
 
-Call this new account `snowplow-acme` (where Acme is your company name). Note the email address you signed up with.
+Call this new account `Ephor-acme` (where Acme is your company name). Note the email address you signed up with.
 
 #### 3. Link the accounts
 
@@ -28,11 +28,11 @@ You should receive an email to the email address for your new sub-account. Copy 
 
 Your accounts are now linked! This will allow us to spin up instances, create new S3 buckets etc.
 
-#### 4. Enable the services that Snowplow requires
+#### 4. Enable the services that Ephor requires
 
-Next, you need to enable the services Snowplow will require in the new subaccount.
+Next, you need to enable the services Ephor will require in the new subaccount.
 
-For the Snowplow batch (Hadoop) flow:
+For the Ephor batch (Hadoop) flow:
 
 * CloudFront
 * CloudFormation
@@ -42,7 +42,7 @@ For the Snowplow batch (Hadoop) flow:
 * S3
 * Redshift
 
-For the Snowplow real-time (Kinesis) flow:
+For the Ephor real-time (Kinesis) flow:
 
 * As above, plus:
 * Kinesis

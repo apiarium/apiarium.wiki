@@ -1,4 +1,4 @@
-**[HOME](Home)** > **[PROJECT & COMMUNITY](Snowplow-project-and-community)**
+**[HOME](Home)** > **[PROJECT & COMMUNITY](Ephor-project-and-community)**
 
 **Our community**
 - [[Talk to us]]  

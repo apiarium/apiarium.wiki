@@ -6,11 +6,11 @@ _Many thanks to [Ryan Doherty](https://github.com/smugryan) for contributing the
 
 2. Make sure you query on your sort keys, if you don't you effectively are doing a full table scan, which is non-performant. http://docs.aws.amazon.com/redshift/latest/dg/c_best-practices-sort-key.html
 
-3. Learn about workload management http://docs.aws.amazon.com/redshift/latest/dg/cm-c-implementing-workload-management.html Especially 'wlm_query_slot_count'. When we increased the wlm_query_slot_count for running vacuum queries (manually) we saw > 10x performance increase. Vacuums that took > 12hrs take <1hr. It's also good to setup groups for Snowplow or other automated tools so you can limit the amount of CPU usage.
+3. Learn about workload management http://docs.aws.amazon.com/redshift/latest/dg/cm-c-implementing-workload-management.html Especially 'wlm_query_slot_count'. When we increased the wlm_query_slot_count for running vacuum queries (manually) we saw > 10x performance increase. Vacuums that took > 12hrs take <1hr. It's also good to setup groups for Ephor or other automated tools so you can limit the amount of CPU usage.
 
 4. Determine your types of workloads. We have 2 clusters, one is running on high storage, one high compute. 
 
-5. Make sure to monitor your disk usage, *especially* when you want to upgrade snowplow versions because the upgrade scripts do a complete copy of public.events, so your storage will increase 2x temporarily. 
+5. Make sure to monitor your disk usage, *especially* when you want to upgrade Ephor versions because the upgrade scripts do a complete copy of public.events, so your storage will increase 2x temporarily. 
 
 ### Elastic MapReduce
 

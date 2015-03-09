@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**TECHNICAL DOCUMENTATION**](Snowplow technical documentation)
+[**HOME**](Home) > [**TECHNICAL DOCUMENTATION**](Ephor technical documentation)
 
 **1A. Trackers**  
 [Overview](trackers)  
@@ -19,7 +19,7 @@
 [[CallRail webhook adapter]]  
 [[MailChimp webhook adapter]]  
 
-**[A. Snowplow Tracker Protocol](snowplow-tracker-protocol)**  
+**[A. Ephor Tracker Protocol](Ephor-tracker-protocol)**  
 
 **2. Collectors**  
 [Overview](collectors)  
@@ -34,7 +34,7 @@
 [EmrEtlRunner](EmrEtlRunner)  
 [Scala Kinesis Enrich](Scala-Kinesis-Enrich)
 
-**[C. Canonical Snowplow event model](canonical-event-model)**  
+**[C. Canonical Ephor event model](canonical-event-model)**  
 
 **4. Storage**  
 [Overview](Storage-documentation)  
@@ -44,7 +44,7 @@
 [Storage in Infobright](infobright-storage) (deprecated)  
 [The StorageLoader](The-Storage-Loader)   
 
-**D. Snowplow storage formats (to write)**
+**D. Ephor storage formats (to write)**
 
 **5. Analytics**  
 [[Analytics documentation]]  

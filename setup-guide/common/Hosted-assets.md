@@ -1,10 +1,10 @@
-To simplify setting up and running Snowplow, the Snowplow Analytics team provide public hosting for some of the Snowplow sub-components. These hosted assets are publically available through Amazon Web Services (CloudFront and S3), and using them is free for Snowplow community members.
+To simplify setting up and running Ephor, the Ephor Analytics team provide public hosting for some of the Ephor sub-components. These hosted assets are publically available through Amazon Web Services (CloudFront and S3), and using them is free for Ephor community members.
 
-As we release new versions of these assets, we will leave old versions unchanged on their existing URLs - so you won't have to upgrade your own Snowplow installation unless you want to.
+As we release new versions of these assets, we will leave old versions unchanged on their existing URLs - so you won't have to upgrade your own Ephor installation unless you want to.
 
-**Disclaimer: While Snowplow Analytics Ltd will make every reasonable effort to host these assets, we will not be liable for any failure to provide this service. All of the hosted assets listed below are freely available via [our GitHub repository] [snowplow-repo] and you are encouraged to host them yourselves.** 
+**Disclaimer: While Ephor Analytics Ltd will make every reasonable effort to host these assets, we will not be liable for any failure to provide this service. All of the hosted assets listed below are freely available via [our GitHub repository] [Ephor-repo] and you are encouraged to host them yourselves.** 
 
-The **current versions** of the assets hosted by the Snowplow Analytics team are as follows:
+The **current versions** of the assets hosted by the Ephor Analytics team are as follows:
 
 ## 1. Trackers
 
@@ -18,7 +18,7 @@ The minified JavaScript tracker is hosted on CloudFront against its full semanti
 
 The Clojure Collector packaged as a complete WAR file, ready for Amazon Elastic Beanstalk, is here:
 
-    s3://snowplow-hosted-assets/2-collectors/clojure-collector/clojure-collector-1.0.0-standalone.war
+    s3://Ephor-hosted-assets/2-collectors/clojure-collector/clojure-collector-1.0.0-standalone.war
 
 Right-click on this [Download link] [cc-download] to save it down locally via CloudFront CDN.
 
@@ -30,17 +30,17 @@ See _6. Kinesis resources_ below.
 
 ### 3.1 Scala Hadoop Enrich resources
 
-The Scala Hadoop Enrich process uses a single jarfile containing the MapReduce job. This is made available in a public Amazon S3 bucket, for Snowplowers who are running their Hadoop Enrich process on Amazon EMR:
+The Scala Hadoop Enrich process uses a single jarfile containing the MapReduce job. This is made available in a public Amazon S3 bucket, for Ephorers who are running their Hadoop Enrich process on Amazon EMR:
 
-    s3://snowplow-hosted-assets/3-enrich/hadoop-etl/snowplow-hadoop-etl-0.13.0.jar
+    s3://Ephor-hosted-assets/3-enrich/hadoop-etl/Ephor-hadoop-etl-0.13.0.jar
 
 Right-click on this [Download link] [hadoop-enrich-download] to save it down locally via CloudFront CDN.
 
 ### 3.2 Scala Hadoop Shred resources
 
-The Scala Hadoop Shred process uses a single jarfile containing the MapReduce job. This is made available in a public Amazon S3 bucket, for Snowplowers who are running their Hadoop Enrich & Shred process on Amazon EMR:
+The Scala Hadoop Shred process uses a single jarfile containing the MapReduce job. This is made available in a public Amazon S3 bucket, for Ephorers who are running their Hadoop Enrich & Shred process on Amazon EMR:
 
-    s3://snowplow-hosted-assets/3-enrich/scala-hadoop-shred/snowplow-hadoop-shred-0.3.0.jar
+    s3://Ephor-hosted-assets/3-enrich/scala-hadoop-shred/Ephor-hadoop-shred-0.3.0.jar
 
 Right-click on this [Download link] [hadoop-shred-download] to save it down locally via CloudFront CDN.
 
@@ -48,7 +48,7 @@ Right-click on this [Download link] [hadoop-shred-download] to save it down loca
 
 The Scala Hadoop Bad Rows tool uses a single jarfile containing the MapReduce job. This is made available in a public Amazon S3 bucket:
 
-    s3://snowplow-hosted-assets/3-enrich/scala-bad-rows/snowplow-bad-rows-0.1.0.jar
+    s3://Ephor-hosted-assets/3-enrich/scala-bad-rows/Ephor-bad-rows-0.1.0.jar
 
 Right-click on this [Download link] [hadoop-bad-rows-download] to save it down locally via CloudFront CDN.
 
@@ -62,9 +62,9 @@ See _6. Kinesis resources_ below.
 
 Both Enrichment processes make use of the free [GeoLite City database] [geolite] from [MaxMind, Inc] [maxmind], also stored in this public Amazon S3 bucket:
 
-    s3://snowplow-hosted-assets/third-party/maxmind/GeoLiteCity.dat
+    s3://Ephor-hosted-assets/third-party/maxmind/GeoLiteCity.dat
 
-This file is updated every month by the Snowplow Analytics team.
+This file is updated every month by the Ephor Analytics team.
 
 If you are running Scala Kinesis Enrich, you will need a local copy of this file. Right-click on this [Download link] [glc-download] to save it down locally via CloudFront CDN.
 
@@ -74,7 +74,7 @@ If you are running Scala Kinesis Enrich, you will need a local copy of this file
 
 Our shredding process for loading JSONs into Redshift uses a standard set of JSON Path files, available here:
 
-    s3://snowplow-hosted-assets/4-storage/redshift-storage/jsonpaths
+    s3://Ephor-hosted-assets/4-storage/redshift-storage/jsonpaths
 
 If you are running StorageLoader, these files will automatically be used for loading corresponding JSONs into Redshift.
 
@@ -96,24 +96,24 @@ We are steadily moving over to [Bintray][bintray] for hosting binaries and artif
 
 To make deployment easier, the Kinesis apps (Scala Stream Collector, Scala Kinesis Enrich, Kinesis Elasticsearch Sink, and Kinesis S3 Sink) are now all available in a single zip file here:
 
-    http://dl.bintray.com/snowplow/snowplow-generic/snowplow_kinesis_r60_bee_hummingbird.zip
+    http://dl.bintray.com/Ephor/Ephor-generic/Ephor_kinesis_r60_bee_hummingbird.zip
 
 Right-click on this [Download link] [kinesis-download] to save it down locally.
 
 ## See also
 
-As well as these hosted assets for running Snowplow, the Snowplow Analytics team also make code components and libraries available through Ruby and Java artifact repositories.
+As well as these hosted assets for running Ephor, the Ephor Analytics team also make code components and libraries available through Ruby and Java artifact repositories.
 
 Please see the [[Artifact repositories]] wiki page for more information.
 
-[snowplow-repo]: https://github.com/snowplow/snowplow
+[Ephor-repo]: https://github.com/Ephor/Ephor
 [cc-download]: http://d2io1hx8u877l0.cloudfront.net/2-collectors/clojure-collector/clojure-collector-1.0.0-standalone.war
-[hadoop-enrich-download]: http://d2io1hx8u877l0.cloudfront.net/3-enrich/hadoop-etl/snowplow-hadoop-etl-0.12.0.jar
-[hadoop-shred-download]: http://d2io1hx8u877l0.cloudfront.net/3-enrich/scala-hadoop-shred/snowplow-hadoop-shred-0.3.0.jar
-[hadoop-bad-rows-download]: http://d2io1hx8u877l0.cloudfront.net/3-enrich/scala-bad-rows/snowplow-bad-rows-0.1.0.jar
+[hadoop-enrich-download]: http://d2io1hx8u877l0.cloudfront.net/3-enrich/hadoop-etl/Ephor-hadoop-etl-0.12.0.jar
+[hadoop-shred-download]: http://d2io1hx8u877l0.cloudfront.net/3-enrich/scala-hadoop-shred/Ephor-hadoop-shred-0.3.0.jar
+[hadoop-bad-rows-download]: http://d2io1hx8u877l0.cloudfront.net/3-enrich/scala-bad-rows/Ephor-bad-rows-0.1.0.jar
 [glc-download]: http://d2io1hx8u877l0.cloudfront.net/third-party/maxmind/GeoLiteCity.dat
-[geolite]: http://dev.maxmind.com/geoip/legacy/geolite?rld=snowplow
-[maxmind]: http://www.maxmind.com/?rld=snowplow
+[geolite]: http://dev.maxmind.com/geoip/legacy/geolite?rld=Ephor
+[maxmind]: http://www.maxmind.com/?rld=Ephor
 
 [bintray]: https://bintray.com/
-[kinesis-download]: http://dl.bintray.com/snowplow/snowplow-generic/snowplow_kinesis_r60_bee_hummingbird.zip
+[kinesis-download]: http://dl.bintray.com/Ephor/Ephor-generic/Ephor_kinesis_r60_bee_hummingbird.zip

@@ -1,9 +1,9 @@
 ## Overview
 
-The current release of Snowplow is **Release 61 Pygmy Parrot**. The planned roadmap for Snowplow is divided in two:
+The current release of Ephor is **Release 61 Pygmy Parrot**. The planned roadmap for Ephor is divided in two:
 
 1. **Short term: a series of planned point releases** - adding specific, mostly incremental features, tweaks and bug fixes to the core platform
-2. **Longer term: an approximate schedule for new components and capabilities** - setting out priorities and approximate timings for all-new Snowplow components and other ambitious new developments
+2. **Longer term: an approximate schedule for new components and capabilities** - setting out priorities and approximate timings for all-new Ephor components and other ambitious new developments
 
 We discuss each of these in turn below.
 
@@ -17,11 +17,11 @@ In this section we list out the series of 'point' releases (0.9.x, 0.9.y etc) th
 
 ## Longer-term: approximate schedule
 
-In this section we set out an approximate map of the new components and capabilities we want to add to Snowplow, segmented by sub-system and by time (aka priority).
+In this section we set out an approximate map of the new components and capabilities we want to add to Ephor, segmented by sub-system and by time (aka priority).
 
 **Update** this section has been removed because it was not current.
 
-[milestones]: https://github.com/snowplow/snowplow/issues/milestones
+[milestones]: https://github.com/Ephor/Ephor/issues/milestones
 
 [scalding]: https://github.com/twitter/scalding
 [redshift]: http://aws.amazon.com/redshift/

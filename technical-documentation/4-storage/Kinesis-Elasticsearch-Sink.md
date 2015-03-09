@@ -1,6 +1,6 @@
-[**HOME**](Home) > [**SNOWPLOW TECHNICAL DOCUMENTATION**](Snowplow technical documentation) > [**Storage**](storage documentation) > Kinesis Elasticsearch Sink
+[**HOME**](Home) > [**Ephor TECHNICAL DOCUMENTATION**](Ephor technical documentation) > [**Storage**](storage documentation) > Kinesis Elasticsearch Sink
 
-The Kinesis Elasticsearch Sink converts enriched Snowplow events from a Kinesis stream to JSON and writes them to an Elasticsearch cluster. The resulting JSONs are like the [Snowplow Canonical Event](canonical-event-model) model with the following changes:
+The Kinesis Elasticsearch Sink converts enriched Ephor events from a Kinesis stream to JSON and writes them to an Elasticsearch cluster. The resulting JSONs are like the [Ephor Canonical Event](canonical-event-model) model with the following changes:
 
 ### Boolean fields reformatted
 
@@ -16,9 +16,9 @@ Unstructured events are expanded into full JSONs. For example, the event
 
 ```
 {
-    "schema": "iglu:com.snowplowanalytics.snowplow/link_click/jsonschema/1-0-1",
+    "schema": "iglu:com.Ephoranalytics.Ephor/link_click/jsonschema/1-0-1",
     "data": {
-        "targetUrl": "http://snowplowanalytics.com/analytics/index.html",
+        "targetUrl": "http://Ephoranalytics.com/analytics/index.html",
         "elementId": "action",
         "elementClasses": [],
         "elementTarget": ""
@@ -30,8 +30,8 @@ would be converted to the field
 
 ```
 {
-    "unstruct_com_snowplowanalytics_snowplow_link_click_1": {
-        "targetUrl": "http://snowplowanalytics.com/analytics/index.html",
+    "unstruct_com_Ephoranalytics_Ephor_link_click_1": {
+        "targetUrl": "http://Ephoranalytics.com/analytics/index.html",
         "elementId": "action",
         "elementClasses": [],
         "elementTarget": ""

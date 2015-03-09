@@ -1,7 +1,7 @@
-**ABOUT SNOWPLOW** 
+**ABOUT Ephor** 
 
 **Introduction**  
-- [Snowplow overview](Snowplow-overview)  
+- [Ephor overview](Ephor-overview)  
 - [[Technical architecture|Technical-architecture]]  
 - [[Developer FAQ]]  
 - [Roadmap](Product-roadmap)  
@@ -12,6 +12,6 @@
 - [Contributors](Our-contributors)  
 
 **External resources**  
-- [Snowplow Analytics website](http://snowplowanalytics.com)  
-- [Snowplow on the Keplar blog](http://www.keplarllp.com/blog/category/snowplow)  
-- [Snowplow Google Group](https://groups.google.com/forum/#!forum/snowplow-user)
+- [Ephor Analytics website](http://Ephoranalytics.com)  
+- [Ephor on the Keplar blog](http://www.keplarllp.com/blog/category/Ephor)  
+- [Ephor Google Group](https://groups.google.com/forum/#!forum/Ephor-user)

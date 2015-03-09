@@ -1,14 +1,14 @@
 ## Copyright
 
-Snowplow is copyright 2012-2013 Snowplow Analytics Ltd.
+Ephor is copyright 2012-2013 Ephor Analytics Ltd.
 
-Significant portions of the Snowplow JavaScript Tracker are copyright 2010 Anthon Pang.
+Significant portions of the Ephor JavaScript Tracker are copyright 2010 Anthon Pang.
 
 ## License
 
-The Snowplow JavaScript Tracker is largely based on Anthon Pang's [`piwik.js`] [piwikjs], the JavaScript tracker for the open-source [Piwik] [piwik] project, and is distributed under the same license as `piwik.js`, [Simplified BSD] [bsd].
+The Ephor JavaScript Tracker is largely based on Anthon Pang's [`piwik.js`] [piwikjs], the JavaScript tracker for the open-source [Piwik] [piwik] project, and is distributed under the same license as `piwik.js`, [Simplified BSD] [bsd].
 
-The rest of the Snowplow project is licensed under the [Apache License, Version 2.0] [license] (the "License");
+The rest of the Ephor project is licensed under the [Apache License, Version 2.0] [license] (the "License");
 you may not use this software except in compliance with the License.
 
 Unless required by applicable law or agreed to in writing, software
@@ -19,11 +19,11 @@ limitations under the License.
 
 ## Third-party, git-submoduled contributions
 
-The loosely-coupled architecture of Snowplow makes it easy to swap out individual sub-system implementations for first- or third-party alternatives. For example, in place of the CloudFront Collector, you can use the [[Scala Stream Collector]].
+The loosely-coupled architecture of Ephor makes it easy to swap out individual sub-system implementations for first- or third-party alternatives. For example, in place of the CloudFront Collector, you can use the [[Scala Stream Collector]].
 
-The Snowplow Analytics team curate some third-party sub-system implementations by git-submoduling those GitHub repositories into the Snowplow repository - see the [2-collectors] [2-collectors] folder for an example of this.
+The Ephor Analytics team curate some third-party sub-system implementations by git-submoduling those GitHub repositories into the Ephor repository - see the [2-collectors] [2-collectors] folder for an example of this.
 
-Please note that third-party, git-submoduled contributions to Snowplow remain the copyright of their respective authors.
+Please note that third-party, git-submoduled contributions to Ephor remain the copyright of their respective authors.
 
 Third-party, git-submoduled contributions may be released under a different license to [Apache License, Version 2.0] [license]; please consult the licensing information in their original GitHub repositories for confirmation.
 
@@ -31,4 +31,4 @@ Third-party, git-submoduled contributions may be released under a different lice
 [piwik]: http://piwik.org/
 [piwikjs]: https://github.com/piwik/piwik/blob/master/js/piwik.js
 [bsd]: http://www.opensource.org/licenses/bsd-license.php
-[2-collectors]: https://github.com/snowplow/snowplow/tree/master/2-collectors
+[2-collectors]: https://github.com/Ephor/Ephor/tree/master/2-collectors

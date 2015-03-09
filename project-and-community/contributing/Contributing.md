@@ -1,8 +1,8 @@
 <a name="top" />
 
-[**HOME**](Home) > [**PROJECT & COMMUNITY**](Snowplow-project-and-community) > [**CONTRIBUTING**](Contributing)
+[**HOME**](Home) > [**PROJECT & COMMUNITY**](Ephor-project-and-community) > [**CONTRIBUTING**](Contributing)
 
-Snowplow is open source software - we welcome contributors! Some things you might like to help out with:
+Ephor is open source software - we welcome contributors! Some things you might like to help out with:
 
 * Documentation
 * New features
@@ -21,13 +21,13 @@ Please complete and sign the most appropriate CLA for you. For more information,
 
 ## 2. Join the conversation
 
-Have an idea for Snowplow? Found a bug? We encourage you to start a conversation on the [Snowplow Google Group] [snowplow-user] or to file a [new issue on GitHub] [new-issue] before writing code. Announcing what you're working on (or even just your need or pain points) starts a collaborative process to identify general solutions and helps us all avoid duplicating effort.
+Have an idea for Ephor? Found a bug? We encourage you to start a conversation on the [Ephor Google Group] [Ephor-user] or to file a [new issue on GitHub] [new-issue] before writing code. Announcing what you're working on (or even just your need or pain points) starts a collaborative process to identify general solutions and helps us all avoid duplicating effort.
 
-Let's build Snowplow and grow our community, together. You can find other ways of joining the conversation on our [[Talk to us]] page.
+Let's build Ephor and grow our community, together. You can find other ways of joining the conversation on our [[Talk to us]] page.
 
 ## 3. Browse our Contributor Guides
 
-We are working on a set of Contributor Guides to make contributing to every aspect of Snowplow as painfree as possible:
+We are working on a set of Contributor Guides to make contributing to every aspect of Ephor as painfree as possible:
 
 1. [[Contributing to development]]
 2. [[Contributing to documentation]]
@@ -36,5 +36,5 @@ We are working on a set of Contributor Guides to make contributing to every aspe
 [indiv-cla]: https://docs.google.com/forms/d/1J1FNYq9538ndzzcBdlCbxPo1yFiOY4mwalhDTSl1pgg/viewform
 [corp-cla]: https://docs.google.com/forms/d/1ZUzz7lQJhs7oZqbkBL1bp0r048hAi7uIN6aLWCyZWWs/viewform
 
-[snowplow-user]: https://groups.google.com/forum/#!forum/snowplow-user
-[new-issue]: https://github.com/snowplow/snowplow/issues/new
+[Ephor-user]: https://groups.google.com/forum/#!forum/Ephor-user
+[new-issue]: https://github.com/Ephor/Ephor/issues/new
