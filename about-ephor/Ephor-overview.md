@@ -1,17 +1,21 @@
-Open source web analytics powered by [Hadoop](http://hadoop.apache.org/), [Hive](http://hive.apache.org/) and [Infobright](http://www.infobright.org/).
+Open source web validation and training tools for security professionals
 
-Ephor is a complete, loosely coupled web analytics platform that lets you capture, store and analyse granular customer-level and event-level data:
+So you're a hacker and you have `1337 skillz`
+But maybe you could get better.
 
-* Drill down to individual customers and events
-* Zoom out to compare behaviours between cohorts and over time
-* Join web analytics data with other data sets (e.g. CRM, media catalogue, product catalogue, offline data)
-* Segment your audience by behaviour
-* Develop recommendations and personalisations engines
+Don't be offended, we just feel that everyone needs to go to the range every day.
+Ranges are expensive and take time to maintain.
+What if there were a free (as in beer) range that you could set up anywhere?
+Yes! you could practice in a legally safe arena, without your neighbors getting pissed at you!
+
+But what comes in the box?
+* Internet in a box
+* Internal and external traffic generation
+* Simulate attacks and defend against them
+
+Get inside the opponents head!
 
 Ephor has been technically designed to:
-
-* Give you access, ownership and control of your own web analytics data (no lock in)
-* Be loosely coupled and extensible, so that it is easy to add e.g. new trackers to capture data from new platforms (e.g. mobile, TV) and put the data to new uses
 
 ### More information
 
