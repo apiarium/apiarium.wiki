@@ -1,6 +1,6 @@
 Welcome to **Ephor** - the open-source platform for network simulation.
 
-This wiki is the main source of documentation for **developers** working with (or contributing to) the Ephor project. If this is your first time hearing about Ephor, we recommend starting with the [Ephor website][website].
+This wiki is the main source of documentation for **developers** working with (or contributing to) the Ephor project. If this is your first time hearing about Ephor, we recommend starting with the [[about page|ephor-overview]].
 
 ## Quick navigation
 
