@@ -1,21 +1,18 @@
-Open source web validation and training tools for security professionals
+#So you're a hacker.
 
-So you're a hacker and you have `1337 skillz`
-But maybe you could get better.
+Maybe you could get better.
 
 Don't be offended, we just feel that everyone needs to go to the range every day.
-Ranges are expensive and take time to maintain.
+Ranges are expensive and take time to maintain, especially when they are full enterprise networks.
+
 What if there were a free (as in beer) range that you could set up anywhere?
-Yes! you could practice in a legally safe arena, without your neighbors getting pissed at you!
 
-But what comes in the box?
-* Internet in a box
-* Internal and external traffic generation
+Well that's what we're attempting:
+* Tools to easily simulate a slice of the internet
+* Full Featured Internal and external traffic generation (DNS, mail, SMB, FTP, SFTP, etc...) that looks real
 * Simulate attacks and defend against them
+* Modular setup to fit into your network
 
-Get inside the opponents head!
-
-Ephor has been technically designed to:
 
 ### More information
 
@@ -25,12 +22,11 @@ This wiki is the main source of documentation for **developers** working with (o
 * [[About Ephor|Ephor-overview]] (this section) - introducing Ephor, why we built it and what it does
 * [[Project and Community|Ephor-project-and-community]] - the open-source project, our community and how to contribute
 * [[Setup Guide|Setting-up-Ephor]] - a step-by-step guide to setting up and running Ephor
-* [[Technical Documentation|Ephor-technical-documentation]] - technical documentation on Ephor and its five sub-systems
+* [[Technical Documentation|Ephor-technical-documentation]] - technical documentation on Ephor and its sub-systems
 
 ### Additional support / resources
 
-* [[Talk to us]] (and other community members) through various channels
-* The team at digital consultancy Keplar have [blogged extensively about Ephor](http://www.keplarllp.com/blog/category/Ephor)  
+* [[Talk to us]] (and other community members) through various channels 
 * Ephor Analytics Ltd ([contact] [contact]) provides consultancy services around Ephor, including setup and business consultancy to use Ephor data to drive customer understanding and growth in customer value and volume. 
 
-[contact]: mailto:services@Ephoranalytics.com
+[contact]: mailto:
