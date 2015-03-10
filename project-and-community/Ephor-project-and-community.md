@@ -8,12 +8,12 @@ To get involved, share your ideas, and collaborate with us, head to our [[Contri
 
 ## Tell the world
 
-Using Ephor in your company? Add your site [to our list](Our-users)!
+Using Apiarium in your company? Add your site [to our list](Our-users)!
 
-## Improve Ephor
+## Improve Apiarium
 
 * [Ticket system] [issues] - report bugs and make feature requests
-* [Ephor wiki] [wiki] - fork it to contribute tips and documentation
+* [Apiarium wiki] [wiki] - fork it to contribute tips and documentation
 
 [issues]: https://github.com/Apiarium/Apiarium/issues
 [wiki]: https://github.com/Apiarium/Apiarium/wiki
