@@ -16,7 +16,7 @@ Someday
 
 [Apiarium issues] [issues]
 
-If you spot a bug, then please raise an issue in our main GitHub project [**apiarium/apiarium**] [new-issue]; likewise if you have developed a cool new feature or improvement in your Apiarium fork, then send us a pull request!
+If you spot a bug, then please raise an issue at [**apiarium/apiarium/issues**] [new-issue]; likewise if you have developed a cool new feature or improvement in your Apiarium fork, then send us a pull request!
 
 If you want to brainstorm a potential new feature, then the Apiarium Google Group (see above) is probably a better place to start.
 
