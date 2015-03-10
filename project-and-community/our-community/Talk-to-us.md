@@ -6,12 +6,6 @@ We want to make it super-easy for Apiarium users and contributors to talk to us 
 
 The Apiarium Google Group is a good first stop for a general inquiry about Apiarium or a specific support issue (e.g. trouble setting Ephor up). It's also a good forum for discussions about the roadmap or potential new functionality.
 
-## IRC
-Someday
-
-## Twitter
-Someday
-
 ## GitHub
 
 [Apiarium issues] [issues]
