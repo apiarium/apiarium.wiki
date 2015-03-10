@@ -1,24 +1,26 @@
 #So you're a hacker.
+read _security professional_
 
 Maybe you could get better.
 
 Don't be offended, we just feel that everyone needs to go to the range every day.
-The only with practice ranges is that they take a lot of work.
+The only thing with practice ranges is that they take a lot of work.
 
-Currently, 
+Currently, There are three modules building out Apiarium: Worker, Outyard, and Swarm
 
-What if there were a free (as in beer) range that you could set up anywhere?
+> ### Worker 
+plugs into your range and acts as an inject platform. With it you can inject social engineering and executable exploits over a network. One of the most powerful features of super is that it utilizes docker instances both to create a malicious presence and present targets
 
-Well that's what we're attempting:
-* Tools to easily simulate a slice of the internet
-* Full Featured Internal and external traffic generation (DNS, mail, SMB, FTP, SFTP, etc...) that looks real
-* Simulate attacks and defend against them
-* Modular setup to fit into your network
+>> ### Swarm (submodule of Worker)
+ is a full-featured traffic generator that looks real and builds on the inject platform provided by Worker.
+ Eventually, this should be a fully configurable and scalable
+ of simulating any sort of realistic looking traffic load on a network. This is not a load tester, but a tool for 
+ validating snort rules and such.
 
+> ### Outyard 
+gives you the ability to simulate a slice of the internet, complete with working DNS names and root hints
 
 ### More information
-
-For documentation geared towards business, product and analytics folk, please see the [Ephor website](http://Ephoranalytics.com).
 
 This wiki is the main source of documentation for **developers** working with (or contributing to) the Ephor project. Sections include:
 * [[About Ephor|Ephor-overview]] (this section) - introducing Ephor, why we built it and what it does
