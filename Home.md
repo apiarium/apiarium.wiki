@@ -1,13 +1,13 @@
-Welcome to **Ephor** - the open-source platform for network simulation.
+Welcome to **Apiarium** - the open-source platform for network simulation.
 
-This wiki is the main source of documentation for **developers** working with (or contributing to) the Ephor project. If this is your first time hearing about Ephor, we recommend starting with the [[about page|ephor-overview]].
+This wiki is the main source of documentation for **developers** working with (or contributing to) the Apiarium project. If this is your first time hearing about Apiarium, we recommend starting with the [[about page|Apiarium-overview]].
 
 ## Quick navigation
 
-| About Ephor             | Project & Community              | Setup Guide          | Technical Documentation                  |
+| About Apiarium             | Project & Community              | Setup Guide          | Technical Documentation                  |
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
 | [[/images/help.png]] | [[/images/users.png]] | [[/images/tools.png]] | [[/images/database.png]] |
-| [[About Ephor|Ephor-overview]] | [[Project & Community|Ephor-project-and-community]]       | [[Setup Guide|Setting-up-Ephor]] | [[Technical Documentation|Ephor-technical-documentation]]|
+| [[About Apiarium|Apiarium-overview]] | [[Project & Community|Ephor-project-and-community]]       | [[Setup Guide|Setting-up-Ephor]] | [[Technical Documentation|Ephor-technical-documentation]]|
 | Introducing Ephor - why we built it and what it does | About the open-source project, our community and how to contribute | A step-by-step guide to running Ephor | Detailed technical documentation on Ephor and its five sub-systems |
 
 ## Questions or need help?
