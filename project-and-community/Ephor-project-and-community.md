@@ -13,8 +13,7 @@ Using Ephor in your company? Add your site [to our list](Our-users)!
 ## Improve Ephor
 
 * [Ticket system] [issues] - report bugs and make feature requests
-* Chat to us - in our #Ephor channel on Freenode
 * [Ephor wiki] [wiki] - fork it to contribute tips and documentation
 
-[issues]: https://github.com/Ephor/Ephor/issues
-[wiki]: https://github.com/Ephor/Ephor/wiki
+[issues]: https://github.com/Apiarium/Apiarium/issues
+[wiki]: https://github.com/Apiarium/Apiarium/wiki
