@@ -23,7 +23,7 @@ gives you the ability to simulate a slice of the internet, complete with working
 ### More information
 
 This wiki is the main source of documentation for **developers** working with (or contributing to) the Apiarium project. Sections include:
-* [[About Worker|Worker-overview]] (this section) - introducing Apiarium, why we built it and what it does
+* [[About Worker|Apiarium-overview]] (this section) - introducing Apiarium, why we built it and what it does
 * [[Project and Community|Apiarium-project-and-community]] - the open-source project, our community and how to contribute
 * [[Setup Guide|Setting-up-Apiarium]] - a step-by-step guide to setting up and running Ephor
 * [[Technical Documentation|Apiarium-technical-documentation]] - technical documentation on Ephor and its sub-systems
