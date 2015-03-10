@@ -3,7 +3,9 @@
 Maybe you could get better.
 
 Don't be offended, we just feel that everyone needs to go to the range every day.
-Ranges are expensive and take time to maintain, especially when they are full enterprise networks.
+The only with practice ranges is that they take a lot of work.
+
+Currently, 
 
 What if there were a free (as in beer) range that you could set up anywhere?
 
