@@ -1,5 +1,5 @@
 #So you're a hacker.
-read _security professional_
+-read _security professional_-
 
 Maybe you could get better.
 
@@ -22,15 +22,15 @@ gives you the ability to simulate a slice of the internet, complete with working
 
 ### More information
 
-This wiki is the main source of documentation for **developers** working with (or contributing to) the Ephor project. Sections include:
-* [[About Ephor|Ephor-overview]] (this section) - introducing Ephor, why we built it and what it does
-* [[Project and Community|Ephor-project-and-community]] - the open-source project, our community and how to contribute
-* [[Setup Guide|Setting-up-Ephor]] - a step-by-step guide to setting up and running Ephor
-* [[Technical Documentation|Ephor-technical-documentation]] - technical documentation on Ephor and its sub-systems
+This wiki is the main source of documentation for **developers** working with (or contributing to) the Apiarium project. Sections include:
+* [[About Worker|Worker-overview]] (this section) - introducing Apiarium, why we built it and what it does
+* [[Project and Community|Apiarium-project-and-community]] - the open-source project, our community and how to contribute
+* [[Setup Guide|Setting-up-Apiarium]] - a step-by-step guide to setting up and running Ephor
+* [[Technical Documentation|Apiarium-technical-documentation]] - technical documentation on Ephor and its sub-systems
 
 ### Additional support / resources
 
 * [[Talk to us]] (and other community members) through various channels 
-* Ephor Analytics Ltd ([contact] [contact]) provides consultancy services around Ephor, including setup and business consultancy to use Ephor data to drive customer understanding and growth in customer value and volume. 
+
 
 [contact]: mailto:
