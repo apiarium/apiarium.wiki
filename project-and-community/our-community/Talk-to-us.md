@@ -4,7 +4,7 @@ We want to make it super-easy for Apiarium users and contributors to talk to us 
 
 [Apiarium Google Group] [google-group]
 
-The Apiarium Google Group is a good first stop for a general inquiry about Apiarium or a specific support issue (e.g. trouble setting Ephor up). It's also a good forum for discussions about the roadmap or potential new functionality.
+The Apiarium Google Group is a good first stop for a general inquiry about Apiarium or a specific support issue (e.g. trouble setting Apiarium up). It's also a good forum for discussions about the roadmap or potential new functionality.
 
 ## GitHub
 
@@ -20,7 +20,7 @@ If you want to brainstorm a potential new feature, then the Apiarium Google Grou
 
 If you want to talk directly to us (e.g. about a commercially sensitive issue), email is the easiest way.
 
-[google-group]: https://groups.google.com/forum/#!forum/Ephor-user
+[google-group]: https://groups.google.com/forum/#!forum/Apiarium-user
 [new-issue]: https://github.com/apiarium/apiarium/issues/new
 [issues]: https://github.com/apiarium/apiarium/issues?direction=desc&sort=created&state=open
 [community-email]: mailto:apiarium@googlegroups.com

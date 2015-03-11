@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**Ephor TECHNICAL DOCUMENTATION**](Ephor technical documentation) > [**Storage**](storage documentation) > Kinesis LZO S3 Sink
+[**HOME**](Home) > [**Apiarium TECHNICAL DOCUMENTATION**](Apiarium technical documentation) > [**Storage**](storage documentation) > Kinesis LZO S3 Sink
 
 ## Overview
 
@@ -7,9 +7,9 @@ The Kinesis LZO S3 Sink reads records from an [Amazon Kinesis][kinesis] stream. 
 See also the [setup guide][setup-guide].
 
 [kinesis]: http://aws.amazon.com/kinesis/
-[Ephor]: http://Ephoranalytics.com
+[Apiarium]: http://Apiariumanalytics.com
 [hadoop-lzo]: https://github.com/twitter/hadoop-lzo
 [protobufs]: https://github.com/google/protobuf/
 [s3]: http://aws.amazon.com/s3/
 [elephant-bird]: https://github.com/twitter/elephant-bird/
-[setup-guide]: https://github.com/Ephor/Ephor/wiki/kinesis-lzo-s3-sink-setup
+[setup-guide]: https://github.com/Apiarium/Apiarium/wiki/kinesis-lzo-s3-sink-setup

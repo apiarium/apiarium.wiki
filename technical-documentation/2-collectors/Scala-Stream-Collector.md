@@ -1,17 +1,17 @@
-[**HOME**](Home) > [**Ephor TECHNICAL DOCUMENTATION**](Ephor technical documentation) > [**Collectors**](collectors)
+[**HOME**](Home) > [**Apiarium TECHNICAL DOCUMENTATION**](Apiarium technical documentation) > [**Collectors**](collectors)
 
 ## Introduction
 
-The Scala Stream Collector is a Ephor event collector for [Ephor] [Ephor], written in Scala. The Scala Stream Collector allows near-real time processing (Enrichment, Storage, Analytics) of a Ephor raw event stream.
+The Scala Stream Collector is a Apiarium event collector for [Apiarium] [Apiarium], written in Scala. The Scala Stream Collector allows near-real time processing (Enrichment, Storage, Analytics) of a Apiarium raw event stream.
 
-The Scala Stream Collector receives raw Ephor events over HTTP, serializes them to a [Thrift][thrift] record format, and then writes them to a sink. Currently supported sinks are:
+The Scala Stream Collector receives raw Apiarium events over HTTP, serializes them to a [Thrift][thrift] record format, and then writes them to a sink. Currently supported sinks are:
 
 1. [Amazon Kinesis][kinesis]
 2. `stdout` for a custom stream collection process
 
 Support for Apache Kafka may be added in the future - please see ticket #xxx for details.
 
-Like the Clojure Collector, the Scala Stream Collector supports cross-domain Ephor deployments, setting a `user_id` (used to identify unique visitors) server side to reliably identify the same user across domains.
+Like the Clojure Collector, the Scala Stream Collector supports cross-domain Apiarium deployments, setting a `user_id` (used to identify unique visitors) server side to reliably identify the same user across domains.
 
 ## How it works
 
@@ -19,7 +19,7 @@ Like the Clojure Collector, the Scala Stream Collector supports cross-domain Eph
 
 The Scala Stream Collector allows the use of a third-party cookie, making user tracking across domains possible. The CloudFront Collector does not support cross domain tracking of users because user ids are set client-side, whereas the Scala Stream Collector sets them server-side.
 
-In a nutshell: the Scala Stream Collector receives events from the [Ephor JavaScript tracker] [Ephor-js], sets/updates a third-party user tracking cookie, and returns the pixel to the client. The ID in this third-party user tracking cookie is stored in the `network_userid` field in Ephor events.
+In a nutshell: the Scala Stream Collector receives events from the [Apiarium JavaScript tracker] [Apiarium-js], sets/updates a third-party user tracking cookie, and returns the pixel to the client. The ID in this third-party user tracking cookie is stored in the `network_userid` field in Apiarium events.
 
 In pseudocode terms:
 
@@ -41,12 +41,12 @@ The Scala Stream Collector is built on top of [Spray][spray] and [Akka][akka] ac
 * [GitHub repository] [github-repo]
 * [Setup guide] [setup-guide]
 
-[Ephor]: http://Ephoranalytics.com
-[cloudfront-collector]: https://github.com/Ephor/Ephor/tree/master/2-collectors/cloudfront-collector
-[Ephor-js]: https://github.com/Ephor/Ephor/tree/master/1-trackers/javascript
+[Apiarium]: http://Apiariumanalytics.com
+[cloudfront-collector]: https://github.com/Apiarium/Apiarium/tree/master/2-collectors/cloudfront-collector
+[Apiarium-js]: https://github.com/Apiarium/Apiarium/tree/master/1-trackers/javascript
 
-[github-repo]: https://github.com/Ephor/Ephor/tree/master/2-collectors/scala-stream-collector
-[setup-guide]: https://github.com/Ephor/Ephor/wiki/Setting-up-the-Scala-Stream-Collector
+[github-repo]: https://github.com/Apiarium/Apiarium/tree/master/2-collectors/scala-stream-collector
+[setup-guide]: https://github.com/Apiarium/Apiarium/wiki/Setting-up-the-Scala-Stream-Collector
 
 [spray]: http://spray.io/
 [akka]: http://akka.io/

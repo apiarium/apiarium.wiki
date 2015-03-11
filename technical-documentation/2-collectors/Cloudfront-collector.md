@@ -1,3 +1,3 @@
-[**HOME**](Home) > [**Ephor TECHNICAL DOCUMENTATION**](Ephor technical documentation) > [**Collectors**](collectors)
+[**HOME**](Home) > [**Apiarium TECHNICAL DOCUMENTATION**](Apiarium technical documentation) > [**Collectors**](collectors)
 
 TO WRITE

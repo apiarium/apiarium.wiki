@@ -1,13 +1,13 @@
 <a name="top" />
 
-[**HOME**](Home) > [**Ephor TECHNICAL DOCUMENTATION**](Ephor technical documentation) > [**Webhooks**](Webhooks) > Pingdom webhook adapter
+[**HOME**](Home) > [**Apiarium TECHNICAL DOCUMENTATION**](Apiarium technical documentation) > [**Webhooks**](Webhooks) > Pingdom webhook adapter
 
 ## Contents
 
 - 1. [Overview](#overview)  
 - 2. [Implementation](#implementation)  
   - 2.1 [Event source](#source)  
-  - 2.2 [Ephor adapter](#adapter)  
+  - 2.2 [Apiarium adapter](#adapter)  
 - 3. [Events](#events)  
 - 4. [See also](#see-also)
 
@@ -27,11 +27,11 @@ Details of the Pingdom webhook format as of 1 November 2014.
 Pingdom sends a single event as a `GET` request with all information in the querystring, without any content type.
 
 <a name="adapter" />
-### 2.2 Ephor adapter
+### 2.2 Apiarium adapter
 
 Implementation: [PingdomAdapter] [pingdom-adapter]
 
-Pingdom webhook support was implemented in [Ephor 0.9.13] [Ephor-0.9.13].
+Pingdom webhook support was implemented in [Apiarium 0.9.13] [Apiarium-0.9.13].
 
 <a name="events" />
 ## 3. Events
@@ -49,13 +49,13 @@ All resources for this webhook's events:
 [[Pingdom webhook setup]]
 
 [pingdom-website]: https://www.pingdom.com/
-[pingdom-adapter]: https://github.com/Ephor/Ephor/blob/master/3-enrich/scala-common-enrich/src/main/scala/com.Ephoranalytics.Ephor.enrich/common/adapters/registry/PingdomAdapter.scala
-[Ephor-0.9.13]: https://github.com/Ephor/Ephor/releases/tag/0.9.13
+[pingdom-adapter]: https://github.com/Apiarium/Apiarium/blob/master/3-enrich/scala-common-enrich/src/main/scala/com.Apiariumanalytics.Apiarium.enrich/common/adapters/registry/PingdomAdapter.scala
+[Apiarium-0.9.13]: https://github.com/Apiarium/Apiarium/releases/tag/0.9.13
 
-[assign-json-schema]: https://github.com/Ephor/iglu-central/tree/master/schemas/com.pingdom/incident_assign/jsonschema/1-0-0
-[assign-json-paths]: https://github.com/Ephor/Ephor/tree/master/4-storage/redshift-storage/jsonpaths/com.pingdom/incident_assign_1.json
-[assign-sql]: https://github.com/Ephor/Ephor/tree/master/4-storage/redshift-storage/sql/com.pingdom/incident_assign_1.sql
+[assign-json-schema]: https://github.com/Apiarium/iglu-central/tree/master/schemas/com.pingdom/incident_assign/jsonschema/1-0-0
+[assign-json-paths]: https://github.com/Apiarium/Apiarium/tree/master/4-storage/redshift-storage/jsonpaths/com.pingdom/incident_assign_1.json
+[assign-sql]: https://github.com/Apiarium/Apiarium/tree/master/4-storage/redshift-storage/sql/com.pingdom/incident_assign_1.sql
 
-[close-json-schema]: https://github.com/Ephor/iglu-central/tree/master/schemas/com.pingdom/incident_notify_of_close/jsonschema/1-0-0
-[close-json-paths]: https://github.com/Ephor/Ephor/tree/master/4-storage/redshift-storage/jsonpaths/com.pingdom/incident_notify_of_close_1.json
-[close-sql]: https://github.com/Ephor/Ephor/tree/master/4-storage/redshift-storage/sql/com.pingdom/incident_notify_of_close_1.sql
+[close-json-schema]: https://github.com/Apiarium/iglu-central/tree/master/schemas/com.pingdom/incident_notify_of_close/jsonschema/1-0-0
+[close-json-paths]: https://github.com/Apiarium/Apiarium/tree/master/4-storage/redshift-storage/jsonpaths/com.pingdom/incident_notify_of_close_1.json
+[close-sql]: https://github.com/Apiarium/Apiarium/tree/master/4-storage/redshift-storage/sql/com.pingdom/incident_notify_of_close_1.sql

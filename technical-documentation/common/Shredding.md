@@ -1,4 +1,4 @@
-Ephor has a Shredding process which consists of two phases:
+Apiarium has a Shredding process which consists of two phases:
 
 1. Extracting unstructured event JSONs and context JSONs from enriched event files into their own files
 2. Loading those files into corresponding tables in Redshift
@@ -23,7 +23,7 @@ For more information on Iglu, see the [Iglu wiki] [iglu-wiki].
 
 Scala Hadoop Shred is a dedicated Scalding job to perform the JSON validation and extraction. This is a five step process:
 
-1. Reads Ephor enriched events from S3
+1. Reads Apiarium enriched events from S3
 2. Extracts any unstructured event JSONs and context JSONs found
 3. Validates that these JSONs conform to schema
 4. Adds metadata to these JSONs to track their origins
@@ -43,4 +43,4 @@ The StorageLoader has functionality to load shredded types into corresponding ta
 
 Configuring this is covered in [Loading shredded types](4-Loading-shredded-types).
 
-[iglu-wiki]: https://github.com/Ephor/iglu/wiki
+[iglu-wiki]: https://github.com/Apiarium/iglu/wiki

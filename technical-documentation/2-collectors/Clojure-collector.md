@@ -1,8 +1,8 @@
-[**HOME**](Home) > [**Ephor TECHNICAL DOCUMENTATION**](Ephor technical documentation) > [**Collectors**](collectors)
+[**HOME**](Home) > [**Apiarium TECHNICAL DOCUMENTATION**](Apiarium technical documentation) > [**Collectors**](collectors)
 
 ## Introduction
 
-The Clojure-based collector is a Ephor event collector for [Ephor] [Ephor], written in Clojure. It is typically used in place of Ephor's [CloudFront-based collector] [cloudfront-collector] when site visitors need to be uniquely identified across multiple different domains (e.g. on a content or ad network).
+The Clojure-based collector is a Apiarium event collector for [Apiarium] [Apiarium], written in Clojure. It is typically used in place of Apiarium's [CloudFront-based collector] [cloudfront-collector] when site visitors need to be uniquely identified across multiple different domains (e.g. on a content or ad network).
 
 It is designed to be easily runnable on [Amazon Elastic Beanstalk] [elastic-beanstalk].
 
@@ -11,13 +11,13 @@ It is designed to be easily runnable on [Amazon Elastic Beanstalk] [elastic-bean
 There are two key aspects to the Clojure Collector:
 
 1. **User identification** - how users are uniquely identified across domains
-2. **Event logging** - how Ephor events are logged ready for Enrichment 
+2. **Event logging** - how Apiarium events are logged ready for Enrichment 
 
 ### User identification
 
 The Clojure Collector allows the use of a third-party cookie, making user tracking across domains possible. The CloudFront Collector does not support cross domain tracking of users because user ids are set client-side, whereas the Clojure Collector sets them server-side.
 
-In a nutshell: the Clojure Collector receives events from the [Ephor JavaScript tracker] [Ephor-js], sets/updates a third-party user tracking cookie, and returns the pixel to the client. The ID in this third-party user tracking cookie is stored in the `network_userid` field in Ephor events.
+In a nutshell: the Clojure Collector receives events from the [Apiarium JavaScript tracker] [Apiarium-js], sets/updates a third-party user tracking cookie, and returns the pixel to the client. The ID in this third-party user tracking cookie is stored in the `network_userid` field in Apiarium events.
 
 In pseudocode terms:
 
@@ -55,15 +55,15 @@ To run it locally:
 * [GitHub repository] [github-repo]
 * [Setup guide] [setup-guide]
 
-[Ephor]: http://Ephoranalytics.com
-[cloudfront-collector]: https://github.com/Ephor/Ephor/tree/master/2-collectors/cloudfront-collector
-[Ephor-js]: https://github.com/Ephor/Ephor/tree/master/1-trackers/javascript
+[Apiarium]: http://Apiariumanalytics.com
+[cloudfront-collector]: https://github.com/Apiarium/Apiarium/tree/master/2-collectors/cloudfront-collector
+[Apiarium-js]: https://github.com/Apiarium/Apiarium/tree/master/1-trackers/javascript
 
 [elastic-beanstalk]: http://aws.amazon.com/elasticbeanstalk/
 [tomcat]: http://tomcat.apache.org/
 
-[github-repo]: https://github.com/Ephor/Ephor/tree/master/2-collectors/clojure-collector
-[setup-guide]: https://github.com/Ephor/Ephor/wiki/Setting-up-the-Clojure-collector
+[github-repo]: https://github.com/Apiarium/Apiarium/tree/master/2-collectors/clojure-collector
+[setup-guide]: https://github.com/Apiarium/Apiarium/wiki/Setting-up-the-Clojure-collector
 
 [ring]: https://github.com/ring-clojure/ring
 [compojure]: https://github.com/weavejester/compojure

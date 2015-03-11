@@ -1,6 +1,6 @@
 <a name="top" />
 
-[**HOME**](Home) > [**PROJECT & COMMUNITY**](Ephor-project-and-community) > [**CONTRIBUTING**](Contributing)
+[**HOME**](Home) > [**PROJECT & COMMUNITY**](Apiarium-project-and-community) > [**CONTRIBUTING**](Contributing)
 
 apiarium is open source software - we welcome contributors! Some things you might like to help out with:
 

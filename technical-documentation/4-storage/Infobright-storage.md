@@ -1,8 +1,8 @@
-[**HOME**](Home) > [**Ephor TECHNICAL DOCUMENTATION**](Ephor technical documentation) > [**Storage**](storage documentation) > Storage in Infobright
+[**HOME**](Home) > [**Apiarium TECHNICAL DOCUMENTATION**](Apiarium technical documentation) > [**Storage**](storage documentation) > Storage in Infobright
 
-Please note: Ephor dropped support for loading data into Infobright with version 0.8.0. We plan to add back Infobright support at a later date, however, this is low priority.
+Please note: Apiarium dropped support for loading data into Infobright with version 0.8.0. We plan to add back Infobright support at a later date, however, this is low priority.
 
-The most recent version of the Ephor table in Infobright is:
+The most recent version of the Apiarium table in Infobright is:
 
 ```sql
 CREATE TABLE IF NOT EXISTS events_009 (

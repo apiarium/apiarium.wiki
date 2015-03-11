@@ -1,6 +1,6 @@
-[**HOME**](Home) > [**Ephor TECHNICAL DOCUMENTATION**](Ephor technical documentation) > [**Storage**](storage documentation) > Kinesis Elasticsearch Sink
+[**HOME**](Home) > [**Apiarium TECHNICAL DOCUMENTATION**](Apiarium technical documentation) > [**Storage**](storage documentation) > Kinesis Elasticsearch Sink
 
-The Kinesis Elasticsearch Sink converts enriched Ephor events from a Kinesis stream to JSON and writes them to an Elasticsearch cluster. The resulting JSONs are like the [Ephor Canonical Event](canonical-event-model) model with the following changes:
+The Kinesis Elasticsearch Sink converts enriched Apiarium events from a Kinesis stream to JSON and writes them to an Elasticsearch cluster. The resulting JSONs are like the [Apiarium Canonical Event](canonical-event-model) model with the following changes:
 
 ### Boolean fields reformatted
 
@@ -16,9 +16,9 @@ Unstructured events are expanded into full JSONs. For example, the event
 
 ```
 {
-    "schema": "iglu:com.Ephoranalytics.Ephor/link_click/jsonschema/1-0-1",
+    "schema": "iglu:com.Apiariumanalytics.Apiarium/link_click/jsonschema/1-0-1",
     "data": {
-        "targetUrl": "http://Ephoranalytics.com/analytics/index.html",
+        "targetUrl": "http://Apiariumanalytics.com/analytics/index.html",
         "elementId": "action",
         "elementClasses": [],
         "elementTarget": ""
@@ -30,8 +30,8 @@ would be converted to the field
 
 ```
 {
-    "unstruct_com_Ephoranalytics_Ephor_link_click_1": {
-        "targetUrl": "http://Ephoranalytics.com/analytics/index.html",
+    "unstruct_com_Apiariumanalytics_Apiarium_link_click_1": {
+        "targetUrl": "http://Apiariumanalytics.com/analytics/index.html",
         "elementId": "action",
         "elementClasses": [],
         "elementTarget": ""

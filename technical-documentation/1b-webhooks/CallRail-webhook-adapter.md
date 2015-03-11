@@ -1,11 +1,11 @@
-[**HOME**](Home) > [**Ephor TECHNICAL DOCUMENTATION**](Ephor technical documentation) > [**Webhooks**](Webhooks) > CallRail webhook adapter
+[**HOME**](Home) > [**Apiarium TECHNICAL DOCUMENTATION**](Apiarium technical documentation) > [**Webhooks**](Webhooks) > CallRail webhook adapter
 
 ## Contents
 
 - 1. [Overview](#overview)  
 - 2. [Implementation](#implementation)  
   - 2.1 [Event source](#source)  
-  - 2.2 [Ephor adapter](#adapter)  
+  - 2.2 [Apiarium adapter](#adapter)  
 - 3. [Events](#events)  
 - 4. [See also](#see-also)
 
@@ -25,11 +25,11 @@ The [CallRail webhook API] [callrail-webhooks] as of 1 November 2014.
 CallRail sends events as a body- and content-type-less `POST` request with all information on the querystring.
 
 <a name="adapter" />
-### 2.2 Ephor adapter
+### 2.2 Apiarium adapter
 
 Implementation: [CallrailAdapter] [callrail-adapter]
 
-CallRail webhook support was implemented in [Ephor 0.9.10] [Ephor-0.9.10].
+CallRail webhook support was implemented in [Apiarium 0.9.10] [Apiarium-0.9.10].
 
 <a name="events" />
 ## 3. Events
@@ -49,9 +49,9 @@ All resources for this webhook's events:
 [callrail-website]: http://www.callrail.com/
 [callrail-webhooks]: https://support.callrail.com/hc/en-us/articles/201211133-Webhooks
 
-[callrail-adapter]: https://github.com/Ephor/Ephor/blob/master/3-enrich/scala-common-enrich/src/main/scala/com.Ephoranalytics.Ephor.enrich/common/adapters/registry/CallrailAdapter.scala
-[Ephor-0.9.10]: https://github.com/Ephor/Ephor/releases/tag/0.9.10
+[callrail-adapter]: https://github.com/Apiarium/Apiarium/blob/master/3-enrich/scala-common-enrich/src/main/scala/com.Apiariumanalytics.Apiarium.enrich/common/adapters/registry/CallrailAdapter.scala
+[Apiarium-0.9.10]: https://github.com/Apiarium/Apiarium/releases/tag/0.9.10
 
-[call-complete-json-schema]: https://github.com/Ephor/iglu-central/tree/master/schemas/com.callrail/call_complete/jsonschema/1-0-0
-[call-complete-json-paths]: https://github.com/Ephor/Ephor/tree/master/4-storage/redshift-storage/jsonpaths/com.callrail/call_complete_1.json
-[call-complete-sql]: https://github.com/Ephor/Ephor/tree/master/4-storage/redshift-storage/sql/com.callrail/call_complete_1.sql 
+[call-complete-json-schema]: https://github.com/Apiarium/iglu-central/tree/master/schemas/com.callrail/call_complete/jsonschema/1-0-0
+[call-complete-json-paths]: https://github.com/Apiarium/Apiarium/tree/master/4-storage/redshift-storage/jsonpaths/com.callrail/call_complete_1.json
+[call-complete-sql]: https://github.com/Apiarium/Apiarium/tree/master/4-storage/redshift-storage/sql/com.callrail/call_complete_1.sql 

@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**TECHNICAL DOCUMENTATION**](Ephor technical documentation)
+[**HOME**](Home) > [**TECHNICAL DOCUMENTATION**](Apiarium technical documentation)
 
 **1A. Trackers**  
 [Overview](trackers)  
@@ -19,7 +19,7 @@
 [[CallRail webhook adapter]]  
 [[MailChimp webhook adapter]]  
 
-**[A. Ephor Tracker Protocol](Ephor-tracker-protocol)**  
+**[A. Apiarium Tracker Protocol](Apiarium-tracker-protocol)**  
 
 **2. Collectors**  
 [Overview](collectors)  
@@ -34,7 +34,7 @@
 [EmrEtlRunner](EmrEtlRunner)  
 [Scala Kinesis Enrich](Scala-Kinesis-Enrich)
 
-**[C. Canonical Ephor event model](canonical-event-model)**  
+**[C. Canonical Apiarium event model](canonical-event-model)**  
 
 **4. Storage**  
 [Overview](Storage-documentation)  
@@ -44,7 +44,7 @@
 [Storage in Infobright](infobright-storage) (deprecated)  
 [The StorageLoader](The-Storage-Loader)   
 
-**D. Ephor storage formats (to write)**
+**D. Apiarium storage formats (to write)**
 
 **5. Analytics**  
 [[Analytics documentation]]  
