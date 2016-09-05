@@ -6,15 +6,16 @@ Maybe you could get better.
 Don't be offended, we just feel that everyone needs to go to the range every day.
 The only thing with practice ranges is that they take a lot of work.
 
-Currently, There are three modules building out Apiarium: Worker, Outyard, and Swarm
+Currently, There are three modules building out Apiarium: Worker, Drone, and Swarm
+> ### Queen
+provides both html and command line interfaces to control the actions for all modules. From the command line, Queen is meant to look and feel very similar to metasploit's interface. From the web, the focus is to create a clean working pane from which an admin can do all of things they would do from the command line. 
 
 > ### Worker 
-plugs into your range and acts as an inject platform. With it you can inject social engineering and executable exploits over a network. One of the most powerful features of super is that it utilizes docker instances both to create a malicious presence and present targets
+plugs into your range and acts as an inject platform. With it you can inject social engineering and executable exploits over a network. One of the most powerful features of Worker is that it utilizes docker instances both to create a malicious presence and present targets.
 
->> ### Swarm (submodule of Worker)
+> ### Drone
  is a full-featured traffic generator that looks real and builds on the inject platform provided by Worker.
- Eventually, this should be a fully configurable and scalable
- of simulating any sort of realistic looking traffic load on a network. This is not a load tester, but a tool for 
+ Eventually, this should be a fully configurable and scalable, capable of simulating any sort of realistic looking traffic load on a network. This is not a load tester, but a tool for 
  validating snort rules and such.
 
 > ### Outyard 
