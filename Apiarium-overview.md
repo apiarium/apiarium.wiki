@@ -8,7 +8,7 @@ The only thing with practice ranges is that they take a lot of work.
 
 Currently, There are 5 modules building out Apiarium: Queen, Worker, Drone, Comb and Outyard.
 > ### Queen
-provides both html and command line interfaces to control the actions for all modules. From the command line, **Queen** is meant to look and feel very similar to metasploit's interface. From the web, the focus is to create a clean working pane from which an admin can do all of things they would do from the command line. 
+provides both html and command line interfaces to control the actions for all modules. From the command line, **Queen** is meant to look and feel very similar to metasploit. From the web, the focus is to create a clean working pane from which an admin can do all of things they would do from the command line. 
 
 > ### Worker 
 plugs into your range and acts as an inject platform. With it you can inject social engineering and executable exploits over a network. **Worker** is a client that installs on either a node in your infrastructure or a **Comb**, making it a versatile tool when using **Apiarium** in an existing range.
