@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**Apiarium TECHNICAL DOCUMENTATION**](Apiarium technical documentation) > Queen
+[**HOME**](Home) > [**Apiarium TECHNICAL DOCUMENTATION**](Apiarium technical documentation) > **Queen**
 ## Contents
 
 - 1. [Overview](#overview)  
