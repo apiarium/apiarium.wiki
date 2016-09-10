@@ -20,7 +20,7 @@ If you want to brainstorm a potential new feature, then the Apiarium Google Grou
 
 If you want to talk directly to us (e.g. about a commercially sensitive issue), email is the easiest way.
 
-[google-group]: https://groups.google.com/forum/#!forum/Apiarium-user
+[google-group]: https://groups.google.com/forum/#!forum/apiarium
 [new-issue]: https://github.com/apiarium/apiarium/issues/new
 [issues]: https://github.com/apiarium/apiarium/issues?direction=desc&sort=created&state=open
 [community-email]: mailto:apiarium@googlegroups.com
