@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**Apiarium TECHNICAL DOCUMENTATION**](Apiarium technical documentation) > **Queen**
+[**HOME**](Home) > [**Apiarium TECHNICAL DOCUMENTATION**](Apiarium technical documentation) > **Outyard**
 ## Contents
 
 - 1. [Overview](#overview)  
@@ -10,6 +10,7 @@
 
 <a name="overview" />
 ## 1. Overview
+Outyard gives you the ability to simulate a slice of the internet, complete with working DNS names and root hints. We already have a sampling, but if you have specific sites you want to emulate, loading them is quite easy.
 
 <a name="implementation" />
 ## 2. Implementation

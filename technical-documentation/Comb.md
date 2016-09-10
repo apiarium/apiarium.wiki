@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**Apiarium TECHNICAL DOCUMENTATION**](Apiarium technical documentation) > **Queen**
+[**HOME**](Home) > [**Apiarium TECHNICAL DOCUMENTATION**](Apiarium technical documentation) > **Comb**
 ## Contents
 
 - 1. [Overview](#overview)  
@@ -10,6 +10,7 @@
 
 <a name="overview" />
 ## 1. Overview
+is a docker instance. Plain and simple. We just have it cued up to host either **Worker**, **Drone** or both. Comb works great for creating more endpoints on your range without eating lots of resources.
 
 <a name="implementation" />
 ## 2. Implementation
